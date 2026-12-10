@@ -10,7 +10,7 @@ st.sidebar.markdown("""
 <div style="text-align:center; padding:20px 5px;">
     <div style="font-size:55px;">🚢🌍</div>
     <h2 style="color:#A84F78;">OURSPACE</h2>
-    <p>International Trade Dashboard</p>
+    <p>International Trade 2025 Dashboard</p>
     <p>Connecting Countries Through Trade</p>
 </div>
 
