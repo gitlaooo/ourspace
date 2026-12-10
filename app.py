@@ -6,12 +6,37 @@ import streamlit as st
 # INTERNATIONAL TRADE DASHBOARD
 # ==========================================
 
-st.set_page_config(
-    page_title="OURSPACE | International Trade Dashboard",
-    page_icon="🌸",
-    layout="wide",
-    initial_sidebar_state="expanded"
-)
+st.sidebar.markdown("""
+<div style="text-align:center; padding:20px 5px;">
+    <div style="font-size:55px;">🚢🌍</div>
+    <h2 style="color:#A84F78;">OURSPACE</h2>
+    <p>International Trade Dashboard</p>
+    <p>Connecting Countries Through Trade</p>
+</div>
+
+<hr>
+
+<div style="text-align:center; padding:15px 5px;">
+    <div style="font-size:35px;">🌐</div>
+    <h4 style="color:#A84F78;">Thank You for Visiting!</h4>
+    <p>We appreciate your time and interest
+    in exploring global trade with us.</p>
+</div>
+
+<hr>
+
+<div style="padding:10px 5px;">
+    <h4 style="color:#A84F78;">📚 DATA SOURCE</h4>
+    <p><b>United Nations Comtrade Database</b></p>
+    <p>International Merchandise Trade Statistics</p>
+    <a href="https://comtradeplus.un.org/"
+       target="_blank"
+       style="color:#A84F78;">
+       Visit UN Comtrade Official Website
+    </a>
+</div>
+""", unsafe_allow_html=True)
+
 
 # ==========================================
 # PINK BLOSSOM THEME
@@ -128,28 +153,6 @@ footer {
 # SIDEBAR BRANDING
 # ==========================================
 
-st.sidebar.markdown(
-    """
-    <div style="text-align:center; padding: 5px 0 12px 0;">
-        <span style="font-size:30px;">🌸</span>
-        <h3 style="
-            color:#A84F7C;
-            margin:5px 0;
-            font-size:22px;
-        ">
-            OURSPACE
-        </h3>
-        <p style="
-            color:#766776;
-            font-size:11px;
-            margin:0;
-        ">
-            International Trade Dashboard
-        </p>
-    </div>
-    """,
-    unsafe_allow_html=True
-)
 
 st.sidebar.divider()
 
@@ -207,14 +210,7 @@ st.sidebar.markdown(
     unsafe_allow_html=True
 )
 
-st.sidebar.markdown(
-    "<div style='text-align:center; color:#A84F7C; font-weight:700;'>Thank You for Visiting!</div>",
-    unsafe_allow_html=True
-)
 
-st.sidebar.caption(
-    "We appreciate your time and interest in exploring OURSPACE."
-)
 
 st.sidebar.markdown(
     "<div style='text-align:center; color:#B96591; font-size:12px; font-style:italic;'>Every insight begins with curiosity.</div>",
